@@ -1,0 +1,37 @@
+[
+  {
+    "input": "photo:1",
+    "tenant": "store-a",
+    "publication": "private",
+    "sha256": "869bb99658dd7d060e9f5355683e9d055565a57d6071f5ad30118561927adea2",
+    "revision": 2
+  },
+  {
+    "input": "photo:independent",
+    "tenant": "store-c",
+    "publication": "public",
+    "sha256": "869bb99658dd7d060e9f5355683e9d055565a57d6071f5ad30118561927adea2",
+    "revision": 1
+  },
+  {
+    "input": "font:1",
+    "tenant": "store-c",
+    "publication": "public",
+    "sha256": "e4d63850bcf7bcbaa04ad8e29d6fccc57f73caf56d1a342ed32d1a54ba96b34a",
+    "revision": 1
+  },
+  {
+    "input": "label:3",
+    "tenant": "store-a",
+    "publication": "private",
+    "sha256": "e9aa903007c0bd33f2a5e1025b3904e7a83033ad2596c657391c5e08012626d7",
+    "revision": 3
+  },
+  {
+    "input": "price:1",
+    "tenant": "store-a",
+    "publication": "private",
+    "sha256": "b6e343dc42d9fb1f5de25b319786e8fbe63daaed1df25e542ec3fe42ee9e96f6",
+    "revision": 1
+  }
+]
